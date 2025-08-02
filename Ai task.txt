@@ -1,0 +1,7 @@
+Ai task :
+
+- dataset ✅
+- classification ✅
+- use some ai model (random forest for ex.) ✅
+- train the ai on this model ✅
+- make a report ✅
